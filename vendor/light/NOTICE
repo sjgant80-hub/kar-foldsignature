@@ -1,0 +1,5 @@
+LIGHT — the estate's inner codec. Created in the Konomi frame.
+Powered by the Konomi architecture, created by Thomas Frumkin, used with his permission.
+Source: sjgant80-hub/konomi-tongue, light/ (codec, packet, sha256, vault, and the public dictionary dict/v1.txt).
+Vendored read-only, byte for byte; test/light-store.test.mjs pins the SHA-256 of each file in SOURCE.json. MIT.
+light-store.mjs is the estate's thin shim over it (house-standard), reading LIGHT or plain JSON and writing LIGHT.

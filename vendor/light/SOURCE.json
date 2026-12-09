@@ -1,0 +1,18 @@
+{
+ "repo": "sjgant80-hub/konomi-tongue",
+ "path": "light/",
+ "commit": "0af3b4a3017d5b4fc72b9ba2add352f71fdd7036",
+ "readAt": "d5f961486b470c0c02e96c7cd7efe49eedac71ed",
+ "note": "LIGHT = the estate's one codec, created in the Konomi frame (Thomas Frumkin). Vendored read-only, byte for byte; test/light-store.test.mjs pins the SHA-256 of each file here, so a drift is caught. The dictionary is the PUBLIC one (light/dict/v1.txt, filtered of private names and secrets); no private corpus ships. light-store.mjs is the estate shim written in house-standard, not part of the pinned source.",
+ "files": {
+  "codec.mjs": "4f018272a05989fe8fbd0f675e0460b35365710a174a88dbf628165ef21f431d",
+  "packet.mjs": "d565bdabdbfc063bf952d1e20cdb14c5564041667c60a560a56f930aff6e5245",
+  "sha256.mjs": "cf60afffd36df071b277da214ed61a7b3f4923e443bfadb06656bb7da4756bc1",
+  "vault.mjs": "827cc46f9782911a7a67a44733bdebb4bd3f3f35de8287afd9b4b064b3f7d0ad",
+  "dict/v1.txt": "d9a1bb41709433c7329fb1b9427a98978334b23306fe7b9bcaaa84f628de7e65"
+ },
+ "shim": {
+  "from": "sjgant80-hub/house-standard",
+  "light-store.mjs": "a26b4c63a22b12d5e34300a8119cc581062ec5438b9b0da291cb5b2a1f0d97a9"
+ }
+}
